@@ -1,0 +1,352 @@
+/* ==========================================================================
+   Йога-туры — «Искусство дыхания» & «Искусство тишины»
+   Палитра: мятно-бежевая, спокойные природные тона
+   ========================================================================== */
+
+:root{
+  --cream:#f7f3ea;        /* тёплый бежевый фон */
+  --cream-deep:#efe8da;   /* бежевый поглубже */
+  --mint:#a8c5b4;         /* мята */
+  --mint-soft:#d7e6dc;    /* светлая мята */
+  --mint-dark:#6f9382;    /* тёмная мята (акценты) */
+  --sage:#8fa89a;         /* шалфей */
+  --beige:#d8c7b0;        /* бежевый акцент */
+  --clay:#b79a7f;         /* тёплый бежево-терракотовый */
+  --ink:#3c3b37;
+  --muted:#7c786e;
+  --line:#e3dccd;
+  --card:#fffdf8;
+}
+
+*{ box-sizing:border-box; }
+
+html{ scroll-behavior:smooth; }
+
+body{
+  margin:0;
+  font-family:"Georgia","Times New Roman",serif;
+  color:var(--ink);
+  background:var(--cream);
+  line-height:1.75;
+}
+
+.wrap{
+  max-width:1000px;
+  margin:0 auto;
+  padding:0 20px;
+}
+
+/* ==========================================================================
+   HERO
+   ========================================================================== */
+
+.hero{
+  position:relative;
+  min-height:460px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  color:#fff;
+  padding:80px 20px 70px;
+  background:
+    linear-gradient(135deg, rgba(111,147,130,.55), rgba(183,154,127,.55)),
+    url("https://images.unsplash.com/photo-1545389336-cf090694435e?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+}
+
+.hero::after{
+  content:"";
+  position:absolute;
+  left:0;
+  right:0;
+  bottom:-1px;
+  height:70px;
+  background:var(--cream);
+  clip-path:polygon(0 100%, 100% 100%, 100% 0, 0 55%);
+}
+
+.hero h1{
+  font-size:2.7rem;
+  margin:0 0 12px;
+  letter-spacing:1px;
+  text-shadow:0 2px 12px rgba(0,0,0,.3);
+}
+
+.hero p{
+  font-size:1.15rem;
+  margin:0;
+  font-style:italic;
+  opacity:.96;
+  text-shadow:0 1px 8px rgba(0,0,0,.35);
+}
+
+.hero .badge{
+  display:inline-block;
+  margin-bottom:20px;
+  padding:6px 18px;
+  border:1px solid rgba(255,255,255,.7);
+  border-radius:999px;
+  font-size:.78rem;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  background:rgba(215,230,220,.18);
+  backdrop-filter:blur(2px);
+}
+
+/* ==========================================================================
+   СЕКЦИИ И ЗАГОЛОВКИ
+   ========================================================================== */
+
+section{ padding:48px 0; }
+
+section h2{
+  font-size:2rem;
+  color:var(--mint-dark);
+  margin:0 0 6px;
+  border-left:5px solid var(--beige);
+  padding-left:14px;
+  line-height:1.25;
+}
+
+.subtitle{
+  color:var(--muted);
+  font-style:italic;
+  margin:0 0 22px;
+  padding-left:20px;
+}
+
+.part-label{
+  display:inline-block;
+  background:var(--clay);
+  color:#fff;
+  font-family:Arial,sans-serif;
+  font-size:.72rem;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  padding:4px 12px;
+  border-radius:3px;
+  margin-bottom:12px;
+}
+
+/* ==========================================================================
+   КАРТОЧКИ
+   ========================================================================== */
+
+.card{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:14px;
+  overflow:hidden;
+  margin:22px 0;
+  box-shadow:0 8px 22px rgba(120,110,90,.08);
+}
+
+.card-img{
+  width:100%;
+  height:280px;
+  object-fit:cover;
+  display:block;
+}
+
+.card-body{ padding:28px 30px 30px; }
+
+.meta{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px 22px;
+  margin:0 0 18px;
+  padding:0;
+  list-style:none;
+  font-family:Arial,sans-serif;
+  font-size:.88rem;
+  color:var(--mint-dark);
+}
+
+.meta li::before{
+  content:"◆ ";
+  color:var(--clay);
+}
+
+.card-body p{ margin:0 0 14px; }
+
+h3{
+  font-size:1.1rem;
+  color:var(--mint-dark);
+  margin:24px 0 10px;
+  font-family:Arial,sans-serif;
+  text-transform:uppercase;
+  letter-spacing:1px;
+  font-weight:600;
+}
+
+/* ==========================================================================
+   СПИСОК ПРОГРАММЫ
+   ========================================================================== */
+
+ul.program{
+  list-style:none;
+  padding:0;
+  margin:0;
+}
+
+ul.program li{
+  position:relative;
+  padding:9px 0 9px 30px;
+  border-bottom:1px dashed var(--line);
+}
+
+ul.program li:last-child{ border-bottom:none; }
+
+ul.program li::before{
+  content:"✦";
+  position:absolute;
+  left:0;
+  top:9px;
+  color:var(--sage);
+}
+
+/* ==========================================================================
+   БЛОК ПРЕПОДАВАТЕЛЯ
+   ========================================================================== */
+
+.teacher{
+  margin-top:18px;
+  padding:14px 18px;
+  background:var(--mint-soft);
+  border-left:4px solid var(--mint-dark);
+  border-radius:0 10px 10px 0;
+  font-size:.97rem;
+}
+
+.teacher strong{ color:var(--mint-dark); }
+
+/* ==========================================================================
+   ГАЛЕРЕЯ
+   ========================================================================== */
+
+.gallery{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:16px;
+  margin:26px 0 0;
+}
+
+.gallery img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+  border-radius:12px;
+  display:block;
+  box-shadow:0 6px 16px rgba(120,110,90,.1);
+}
+
+/* ==========================================================================
+   ТАБЛИЦА ПРОГРАММЫ
+   ========================================================================== */
+
+.table-wrap{
+  overflow-x:auto;
+  margin-top:20px;
+}
+
+table.program{
+  width:100%;
+  border-collapse:collapse;
+  background:var(--card);
+  border-radius:14px;
+  overflow:hidden;
+  box-shadow:0 8px 22px rgba(120,110,90,.08);
+  font-size:.97rem;
+}
+
+table.program thead{
+  background:var(--mint-dark);
+  color:#fff;
+  font-family:Arial,sans-serif;
+  text-transform:uppercase;
+  letter-spacing:1px;
+  font-size:.8rem;
+}
+
+table.program th,
+table.program td{
+  padding:14px 18px;
+  text-align:left;
+  border-bottom:1px solid var(--line);
+  vertical-align:top;
+}
+
+table.program tbody tr:nth-child(even){ background:#f2efe6; }
+table.program tbody tr:last-child td{ border-bottom:none; }
+
+table.program td:first-child{
+  white-space:nowrap;
+  color:var(--mint-dark);
+  font-weight:bold;
+  font-family:Arial,sans-serif;
+}
+
+/* ==========================================================================
+   БЛОК-АКЦЕНТ (Шиваратри)
+   ========================================================================== */
+
+.highlight{
+  display:flex;
+  gap:18px;
+  align-items:center;
+  background:var(--mint-soft);
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:18px 22px;
+  margin:26px 0;
+}
+
+.highlight img{
+  width:110px;
+  height:110px;
+  object-fit:cover;
+  border-radius:10px;
+  flex-shrink:0;
+}
+
+.highlight p{
+  margin:0;
+  font-style:italic;
+  color:#4f6459;
+}
+
+/* ==========================================================================
+   ПОДВАЛ
+   ========================================================================== */
+
+footer{
+  background:var(--mint-dark);
+  color:#eef4f0;
+  text-align:center;
+  padding:28px 20px;
+  font-family:Arial,sans-serif;
+  font-size:.85rem;
+  margin-top:30px;
+}
+
+/* ==========================================================================
+   АДАПТИВ
+   ========================================================================== */
+
+@media (max-width:680px){
+  .hero h1{ font-size:1.9rem; }
+  .hero{
+    min-height:360px;
+    padding:60px 20px 55px;
+  }
+  section h2{ font-size:1.5rem; }
+  .card-body{ padding:20px; }
+  .card-img{ height:200px; }
+  .gallery{ grid-template-columns:1fr; }
+  .highlight{ flex-direction:column; text-align:center; }
+  table.program th,
+  table.program td{
+    padding:10px 12px;
+    font-size:.88rem;
+  }
+}
